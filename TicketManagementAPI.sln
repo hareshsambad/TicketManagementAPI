@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketManagementAPI", "TicketManagementAPI.csproj", "{EE3731C0-D3FF-498A-A0BA-1C1EFEBDA27A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE3731C0-D3FF-498A-A0BA-1C1EFEBDA27A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE3731C0-D3FF-498A-A0BA-1C1EFEBDA27A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE3731C0-D3FF-498A-A0BA-1C1EFEBDA27A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE3731C0-D3FF-498A-A0BA-1C1EFEBDA27A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C4923B6-CCE8-44E6-B2C5-9FCE796CC5BC}
+	EndGlobalSection
+EndGlobal
